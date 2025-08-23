@@ -1,1 +1,3 @@
 # CheSSH
+
+Multiplayer ssh chess
